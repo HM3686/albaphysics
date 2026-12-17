@@ -202,7 +202,7 @@ final class ClothSim {
 
     private void collide(CapeFrame f, AbstractClientPlayerEntity p) {
         double feet = p.getY();
-        boolean ground = p.onGround;
+        boolean ground = p.isOnGround();
         for (int i = nx; i < n; i++) {
             int o = i * 3;
             f.toLocal(cur[o], cur[o + 1], cur[o + 2], tmp);
