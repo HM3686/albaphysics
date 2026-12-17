@@ -1,0 +1,25 @@
+modLoader = "javafml"
+loaderVersion = "[36,)"
+license = "MIT"
+
+[[mods]]
+modId = "albaphysics"
+version = "${file.jarVersion}"
+displayName = "Alba Physics"
+description = '''
+Items que caen y se posan en el suelo de forma realista, y capas con fisica de tela: flotan en el agua, ondean al correr y se estiran en el aire al volar.
+'''
+
+[[dependencies.albaphysics]]
+    modId = "forge"
+    mandatory = true
+    versionRange = "[36,)"
+    ordering = "NONE"
+    side = "CLIENT"
+
+[[dependencies.albaphysics]]
+    modId = "minecraft"
+    mandatory = true
+    versionRange = "[1.16.5]"
+    ordering = "NONE"
+    side = "CLIENT"
