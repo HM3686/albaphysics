@@ -92,7 +92,7 @@ public class RealisticItemRenderer extends net.minecraft.client.renderer.entity.
         }
 
         boolean inWater = entity.isInWater();
-        boolean ground = entity.onGround;
+        boolean ground = entity.isOnGround();
         float tumble = (float) (double) PhysConfig.ITEM_TUMBLE.get();
 
         // orientacion objetivo
